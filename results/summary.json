@@ -1,0 +1,486 @@
+{
+  "grid_stats": {
+    "raw_rows": 141826,
+    "full_grid_rows": 146200,
+    "missing_dates_filled": 4374,
+    "missing_dates_pct": 2.99
+  },
+  "best_model": "HistGBR_Trees",
+  "model_summary": [
+    {
+      "model": "HistGBR_Trees",
+      "MAE": 10.064,
+      "RMSE": 14.924,
+      "WAPE_pct": 30.258
+    },
+    {
+      "model": "PyTorch_MLP",
+      "MAE": 10.332,
+      "RMSE": 15.286,
+      "WAPE_pct": 31.045
+    },
+    {
+      "model": "Ridge_Linear",
+      "MAE": 12.276,
+      "RMSE": 16.653,
+      "WAPE_pct": 36.912
+    },
+    {
+      "model": "Seasonal_Naive",
+      "MAE": 17.63,
+      "RMSE": 25.593,
+      "WAPE_pct": 52.955
+    }
+  ],
+  "window_metrics": [
+    {
+      "window": 1,
+      "test_start": "2024-09-11",
+      "test_end": "2024-10-08",
+      "model": "Seasonal_Naive",
+      "MAE": 22.116,
+      "RMSE": 31.001,
+      "WAPE_pct": 65.21
+    },
+    {
+      "window": 1,
+      "test_start": "2024-09-11",
+      "test_end": "2024-10-08",
+      "model": "Ridge_Linear",
+      "MAE": 13.53,
+      "RMSE": 18.028,
+      "WAPE_pct": 39.89
+    },
+    {
+      "window": 1,
+      "test_start": "2024-09-11",
+      "test_end": "2024-10-08",
+      "model": "HistGBR_Trees",
+      "MAE": 11.038,
+      "RMSE": 16.143,
+      "WAPE_pct": 32.54
+    },
+    {
+      "window": 1,
+      "test_start": "2024-09-11",
+      "test_end": "2024-10-08",
+      "model": "PyTorch_MLP",
+      "MAE": 12.169,
+      "RMSE": 16.906,
+      "WAPE_pct": 35.88
+    },
+    {
+      "window": 2,
+      "test_start": "2024-10-09",
+      "test_end": "2024-11-05",
+      "model": "Seasonal_Naive",
+      "MAE": 16.747,
+      "RMSE": 24.673,
+      "WAPE_pct": 50.37
+    },
+    {
+      "window": 2,
+      "test_start": "2024-10-09",
+      "test_end": "2024-11-05",
+      "model": "Ridge_Linear",
+      "MAE": 11.602,
+      "RMSE": 15.884,
+      "WAPE_pct": 34.89
+    },
+    {
+      "window": 2,
+      "test_start": "2024-10-09",
+      "test_end": "2024-11-05",
+      "model": "HistGBR_Trees",
+      "MAE": 9.635,
+      "RMSE": 14.428,
+      "WAPE_pct": 28.98
+    },
+    {
+      "window": 2,
+      "test_start": "2024-10-09",
+      "test_end": "2024-11-05",
+      "model": "PyTorch_MLP",
+      "MAE": 9.811,
+      "RMSE": 14.756,
+      "WAPE_pct": 29.5
+    },
+    {
+      "window": 3,
+      "test_start": "2024-11-06",
+      "test_end": "2024-12-03",
+      "model": "Seasonal_Naive",
+      "MAE": 14.203,
+      "RMSE": 21.124,
+      "WAPE_pct": 43.58
+    },
+    {
+      "window": 3,
+      "test_start": "2024-11-06",
+      "test_end": "2024-12-03",
+      "model": "Ridge_Linear",
+      "MAE": 10.358,
+      "RMSE": 14.221,
+      "WAPE_pct": 31.79
+    },
+    {
+      "window": 3,
+      "test_start": "2024-11-06",
+      "test_end": "2024-12-03",
+      "model": "HistGBR_Trees",
+      "MAE": 8.213,
+      "RMSE": 12.64,
+      "WAPE_pct": 25.2
+    },
+    {
+      "window": 3,
+      "test_start": "2024-11-06",
+      "test_end": "2024-12-03",
+      "model": "PyTorch_MLP",
+      "MAE": 8.147,
+      "RMSE": 12.49,
+      "WAPE_pct": 25.0
+    },
+    {
+      "window": 4,
+      "test_start": "2024-12-04",
+      "test_end": "2024-12-31",
+      "model": "Seasonal_Naive",
+      "MAE": 17.452,
+      "RMSE": 25.574,
+      "WAPE_pct": 52.66
+    },
+    {
+      "window": 4,
+      "test_start": "2024-12-04",
+      "test_end": "2024-12-31",
+      "model": "Ridge_Linear",
+      "MAE": 13.613,
+      "RMSE": 18.479,
+      "WAPE_pct": 41.08
+    },
+    {
+      "window": 4,
+      "test_start": "2024-12-04",
+      "test_end": "2024-12-31",
+      "model": "HistGBR_Trees",
+      "MAE": 11.369,
+      "RMSE": 16.483,
+      "WAPE_pct": 34.31
+    },
+    {
+      "window": 4,
+      "test_start": "2024-12-04",
+      "test_end": "2024-12-31",
+      "model": "PyTorch_MLP",
+      "MAE": 11.201,
+      "RMSE": 16.992,
+      "WAPE_pct": 33.8
+    }
+  ],
+  "error_by_category": [
+    {
+      "category": "Dairy",
+      "mean_sales": 44.271,
+      "MAE": 13.754,
+      "n_rows": 4480,
+      "WAPE_pct": 27.9
+    },
+    {
+      "category": "Bakery",
+      "mean_sales": 39.807,
+      "MAE": 11.106,
+      "n_rows": 4480,
+      "WAPE_pct": 27.394
+    },
+    {
+      "category": "Beverages",
+      "mean_sales": 35.367,
+      "MAE": 9.688,
+      "n_rows": 4480,
+      "WAPE_pct": 31.068
+    },
+    {
+      "category": "Snacks",
+      "mean_sales": 28.96,
+      "MAE": 9.213,
+      "n_rows": 4480,
+      "WAPE_pct": 37.014
+    },
+    {
+      "category": "Household",
+      "mean_sales": 17.713,
+      "MAE": 6.556,
+      "n_rows": 4480,
+      "WAPE_pct": 31.813
+    }
+  ],
+  "error_by_period": [
+    {
+      "period_type": "Будни (Пн-Пт)",
+      "mean_sales": 30.08,
+      "MAE": 9.175,
+      "n_rows": 14727
+    },
+    {
+      "period_type": "Выходные (Сб-Вс)",
+      "mean_sales": 38.984,
+      "MAE": 11.811,
+      "n_rows": 5943
+    },
+    {
+      "period_type": "Промо-дни (резкий скачок)",
+      "mean_sales": 40.198,
+      "MAE": 11.621,
+      "n_rows": 1730
+    }
+  ],
+  "benchmark": [
+    {
+      "scope": "1 магазин (S01)",
+      "rows_after_prep": 14060,
+      "prep_time_s": 0.078,
+      "ridge_time_s": 0.054,
+      "hgbr_time_s": 3.037,
+      "mlp_time_s": 2.639,
+      "total_time_s": 5.808,
+      "peak_memory_mb": 16.44
+    },
+    {
+      "scope": "10 магазинов (вся сеть)",
+      "rows_after_prep": 140600,
+      "prep_time_s": 0.399,
+      "ridge_time_s": 0.682,
+      "hgbr_time_s": 6.028,
+      "mlp_time_s": 25.498,
+      "total_time_s": 32.607,
+      "peak_memory_mb": 152.96
+    }
+  ],
+  "daily_last_window": [
+    {
+      "date": "2024-12-04",
+      "units_sold": 5451,
+      "pred_Seasonal_Naive": 6216.0,
+      "pred_Ridge_Linear": 4943.5,
+      "pred_HistGBR_Trees": 5563.8,
+      "pred_PyTorch_MLP": 5565.7001953125
+    },
+    {
+      "date": "2024-12-05",
+      "units_sold": 4431,
+      "pred_Seasonal_Naive": 6088.0,
+      "pred_Ridge_Linear": 6638.3,
+      "pred_HistGBR_Trees": 5589.0,
+      "pred_PyTorch_MLP": 5639.89990234375
+    },
+    {
+      "date": "2024-12-06",
+      "units_sold": 7894,
+      "pred_Seasonal_Naive": 7780.0,
+      "pred_Ridge_Linear": 7566.9,
+      "pred_HistGBR_Trees": 8116.1,
+      "pred_PyTorch_MLP": 7958.10009765625
+    },
+    {
+      "date": "2024-12-07",
+      "units_sold": 8283,
+      "pred_Seasonal_Naive": 6203.0,
+      "pred_Ridge_Linear": 8524.0,
+      "pred_HistGBR_Trees": 8553.9,
+      "pred_PyTorch_MLP": 8612.0
+    },
+    {
+      "date": "2024-12-08",
+      "units_sold": 7721,
+      "pred_Seasonal_Naive": 8175.0,
+      "pred_Ridge_Linear": 7645.4,
+      "pred_HistGBR_Trees": 7972.4,
+      "pred_PyTorch_MLP": 7741.10009765625
+    },
+    {
+      "date": "2024-12-09",
+      "units_sold": 4962,
+      "pred_Seasonal_Naive": 5925.0,
+      "pred_Ridge_Linear": 4544.7,
+      "pred_HistGBR_Trees": 4921.1,
+      "pred_PyTorch_MLP": 4771.0
+    },
+    {
+      "date": "2024-12-10",
+      "units_sold": 3591,
+      "pred_Seasonal_Naive": 5949.0,
+      "pred_Ridge_Linear": 4074.3,
+      "pred_HistGBR_Trees": 5057.8,
+      "pred_PyTorch_MLP": 4968.39990234375
+    },
+    {
+      "date": "2024-12-11",
+      "units_sold": 5829,
+      "pred_Seasonal_Naive": 5451.0,
+      "pred_Ridge_Linear": 5095.7,
+      "pred_HistGBR_Trees": 5642.3,
+      "pred_PyTorch_MLP": 5693.60009765625
+    },
+    {
+      "date": "2024-12-12",
+      "units_sold": 5890,
+      "pred_Seasonal_Naive": 4431.0,
+      "pred_Ridge_Linear": 7427.3,
+      "pred_HistGBR_Trees": 5943.9,
+      "pred_PyTorch_MLP": 5986.2998046875
+    },
+    {
+      "date": "2024-12-13",
+      "units_sold": 7685,
+      "pred_Seasonal_Naive": 7894.0,
+      "pred_Ridge_Linear": 8013.5,
+      "pred_HistGBR_Trees": 8040.9,
+      "pred_PyTorch_MLP": 7675.0
+    },
+    {
+      "date": "2024-12-14",
+      "units_sold": 7659,
+      "pred_Seasonal_Naive": 8283.0,
+      "pred_Ridge_Linear": 7434.7,
+      "pred_HistGBR_Trees": 8050.3,
+      "pred_PyTorch_MLP": 8026.39990234375
+    },
+    {
+      "date": "2024-12-15",
+      "units_sold": 4615,
+      "pred_Seasonal_Naive": 7721.0,
+      "pred_Ridge_Linear": 6617.8,
+      "pred_HistGBR_Trees": 6800.1,
+      "pred_PyTorch_MLP": 6364.39990234375
+    },
+    {
+      "date": "2024-12-16",
+      "units_sold": 5696,
+      "pred_Seasonal_Naive": 4962.0,
+      "pred_Ridge_Linear": 5137.1,
+      "pred_HistGBR_Trees": 5263.1,
+      "pred_PyTorch_MLP": 5406.5
+    },
+    {
+      "date": "2024-12-17",
+      "units_sold": 5803,
+      "pred_Seasonal_Naive": 3591.0,
+      "pred_Ridge_Linear": 5319.1,
+      "pred_HistGBR_Trees": 5836.9,
+      "pred_PyTorch_MLP": 5845.2998046875
+    },
+    {
+      "date": "2024-12-18",
+      "units_sold": 5845,
+      "pred_Seasonal_Naive": 5829.0,
+      "pred_Ridge_Linear": 5720.8,
+      "pred_HistGBR_Trees": 5906.0,
+      "pred_PyTorch_MLP": 5670.0
+    },
+    {
+      "date": "2024-12-19",
+      "units_sold": 5446,
+      "pred_Seasonal_Naive": 5890.0,
+      "pred_Ridge_Linear": 6600.0,
+      "pred_HistGBR_Trees": 5838.8,
+      "pred_PyTorch_MLP": 5554.89990234375
+    },
+    {
+      "date": "2024-12-20",
+      "units_sold": 8398,
+      "pred_Seasonal_Naive": 7685.0,
+      "pred_Ridge_Linear": 8219.9,
+      "pred_HistGBR_Trees": 10382.3,
+      "pred_PyTorch_MLP": 10268.099609375
+    },
+    {
+      "date": "2024-12-21",
+      "units_sold": 12039,
+      "pred_Seasonal_Naive": 7659.0,
+      "pred_Ridge_Linear": 8573.4,
+      "pred_HistGBR_Trees": 10942.9,
+      "pred_PyTorch_MLP": 10445.5
+    },
+    {
+      "date": "2024-12-22",
+      "units_sold": 10824,
+      "pred_Seasonal_Naive": 4615.0,
+      "pred_Ridge_Linear": 8733.7,
+      "pred_HistGBR_Trees": 9204.1,
+      "pred_PyTorch_MLP": 8579.099609375
+    },
+    {
+      "date": "2024-12-23",
+      "units_sold": 6038,
+      "pred_Seasonal_Naive": 5696.0,
+      "pred_Ridge_Linear": 6350.7,
+      "pred_HistGBR_Trees": 5386.0,
+      "pred_PyTorch_MLP": 6105.7998046875
+    },
+    {
+      "date": "2024-12-24",
+      "units_sold": 3661,
+      "pred_Seasonal_Naive": 5803.0,
+      "pred_Ridge_Linear": 4921.0,
+      "pred_HistGBR_Trees": 3998.5,
+      "pred_PyTorch_MLP": 5687.89990234375
+    },
+    {
+      "date": "2024-12-25",
+      "units_sold": 2283,
+      "pred_Seasonal_Naive": 5845.0,
+      "pred_Ridge_Linear": 5767.9,
+      "pred_HistGBR_Trees": 5704.7,
+      "pred_PyTorch_MLP": 6706.2998046875
+    },
+    {
+      "date": "2024-12-26",
+      "units_sold": 8514,
+      "pred_Seasonal_Naive": 5446.0,
+      "pred_Ridge_Linear": 7575.1,
+      "pred_HistGBR_Trees": 7729.4,
+      "pred_PyTorch_MLP": 8311.7001953125
+    },
+    {
+      "date": "2024-12-27",
+      "units_sold": 11305,
+      "pred_Seasonal_Naive": 8398.0,
+      "pred_Ridge_Linear": 8698.6,
+      "pred_HistGBR_Trees": 10487.9,
+      "pred_PyTorch_MLP": 11173.7998046875
+    },
+    {
+      "date": "2024-12-28",
+      "units_sold": 10344,
+      "pred_Seasonal_Naive": 12039.0,
+      "pred_Ridge_Linear": 8474.8,
+      "pred_HistGBR_Trees": 10652.1,
+      "pred_PyTorch_MLP": 10436.2998046875
+    },
+    {
+      "date": "2024-12-29",
+      "units_sold": 4880,
+      "pred_Seasonal_Naive": 10824.0,
+      "pred_Ridge_Linear": 6841.0,
+      "pred_HistGBR_Trees": 5437.7,
+      "pred_PyTorch_MLP": 5059.7998046875
+    },
+    {
+      "date": "2024-12-30",
+      "units_sold": 1723,
+      "pred_Seasonal_Naive": 6038.0,
+      "pred_Ridge_Linear": 5776.5,
+      "pred_HistGBR_Trees": 4430.2,
+      "pred_PyTorch_MLP": 3258.89990234375
+    },
+    {
+      "date": "2024-12-31",
+      "units_sold": 8765,
+      "pred_Seasonal_Naive": 3661.0,
+      "pred_Ridge_Linear": 5831.7,
+      "pred_HistGBR_Trees": 5268.8,
+      "pred_PyTorch_MLP": 5699.39990234375
+    }
+  ]
+}

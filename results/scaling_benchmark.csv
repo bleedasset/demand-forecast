@@ -1,0 +1,3 @@
+scope,rows_after_prep,prep_time_s,ridge_time_s,hgbr_time_s,mlp_time_s,total_time_s,peak_memory_mb
+1 магазин (S01),14060,0.078,0.054,3.037,2.639,5.808,16.44
+10 магазинов (вся сеть),140600,0.399,0.682,6.028,25.498,32.607,152.96

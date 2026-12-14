@@ -1,0 +1,5 @@
+model,MAE,RMSE,WAPE_pct
+HistGBR_Trees,10.064,14.924,30.258
+PyTorch_MLP,10.332,15.286,31.045
+Ridge_Linear,12.276,16.653,36.912
+Seasonal_Naive,17.63,25.593,52.955
